@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "kt-sandbox"
-version = "0.1.1"
+version = "0.1.2"
 description = "Persistent Docker sandboxes with an MCP server inside, plus a manager to open, save and lock them down."
 readme = "README.md"
 requires-python = ">=3.10"
@@ -15,11 +15,11 @@ dependencies = [
 
 [project.optional-dependencies]
 manager = ["docker>=7", "pyyaml>=6"]
-server = ["kohakuterrarium>=2.2.0,<3"]
+server = ["kohakuterrarium>=2.2.0,<4"]
 dev = [
     "black",
     "docker>=7",
-    "kohakuterrarium>=2.2.0,<3",
+    "kohakuterrarium>=2.2.0,<4",
     "pytest",
     "pytest-asyncio",
     "pyyaml>=6",

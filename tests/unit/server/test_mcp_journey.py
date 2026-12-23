@@ -171,7 +171,7 @@ async def journey(session: ClientSession, workdir) -> str:
     assert "bytes omitted" in big and len(big.encode()) < 2100
 
     missing = await call("read", path="nope.txt")
-    assert missing.isError and text_of(missing) == "File not found: nope.txt"
+    assert missing.isError and text_of(missing).startswith("File not found: nope.txt")
     return init.instructions
 
 
